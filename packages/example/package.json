@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@vue/composition-api": "^1.0.0-rc.6",
-    "vue-demi": "^0.7.4",
+    "vue-demi": "^0.14.0",
     "vue-insta-stories": "^0.9.0"
   },
   "devDependencies": {
